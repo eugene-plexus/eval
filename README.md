@@ -1,5 +1,12 @@
 # eugene-plexus-eval
 
+> **Retired as of 2026-09-08.** This repository belongs to the former LLM training
+> platform, not the current inference control plane. The documentation below is
+> historical. Its contracts were removed from current specs; retain the historical
+> pin rather than regenerating against today's schemas. The repository remains
+> unarchived on GitHub, but is not maintained as an active component.
+> See the [current project overview](https://github.com/eugene-plexus/specs#readme).
+
 Checkpoint evaluation engine for [Eugene Plexus](https://github.com/eugene-plexus).
 
 ## What this is
